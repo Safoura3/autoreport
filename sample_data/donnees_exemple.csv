@@ -1,0 +1,7 @@
+reference,piece,type_essai,date_essai,operateur,valeur_mesuree,unite,seuil,statut
+ESS-2026-001,Aube turbine HP,Vibratoire HCF,2026-03-12,S. Mamboune,412,Hz,400,Conforme
+ESS-2026-002,Disque compresseur,Fatigue LCF,2026-03-14,S. Mamboune,287,MPa,300,Non conforme
+ESS-2026-003,Carter intermediaire,Survitesse,2026-03-15,J. Durand,10450,tr/min,10000,Conforme
+ESS-2026-004,Aube fan,Ingestion,2026-03-18,A. Bernard,98,J,90,Conforme
+ESS-2026-005,Arbre HP,Endurance vibratoire,2026-03-20,S. Mamboune,356,Hz,400,Non conforme
+ESS-2026-006,Chambre combustion,Statique,2026-03-22,J. Durand,615,MPa,600,Conforme
